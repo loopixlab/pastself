@@ -18,4 +18,4 @@ Phaser は MIT ライセンス。ライセンスは LICENSE-Phaser.md に同梱�
 
 ## プライバシー・アクセス解析
 - privacy.html: SHADOW ASSASSIN と共通のプライバシーポリシー。
-- GA4は停止済み。Cloudflare Web Analytics のタグ発行後、Cookieレスアクセス解析を導入予定。
+- GA4は削除済み。Cloudflare Web Analytics でページ表示・訪問数等を計測。ゲーム固有のプレイ結果を送信しない。
