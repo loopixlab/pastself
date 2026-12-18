@@ -69,13 +69,6 @@
       }
     }
   }
-  window.pastAnalytics = {
-    event(name, params = {}) {
-      if (!isProduction || choice !== 'granted' || !loaded ||
-          window[disabledKey] || typeof window.gtag !== 'function') return;
-      window.gtag('event', name, {game_name:'pastself', ...params, send_to: ID});
-    }
-  };
   allow.addEventListener('click',()=>{ if(choice==='granted' && loaded) hide(); else save('granted'); });
   deny.addEventListener('click',()=>save('denied'));
   settings.addEventListener('click',()=>notice.classList.contains('hidden') ? show() : hide());

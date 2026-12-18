@@ -18,8 +18,4 @@ Phaser は MIT ライセンス。ライセンスは LICENSE-Phaser.md に同梱�
 
 ## Google Analytics 4
 - analytics.js: GA4タグ（G-EMTFJBS855）と同意設定を管理。本番URLのみに送信し、許可された場合のみタグを読み込む。広告関連の同意は拒否状態。拒否してもゲームは利用可能。
-- game_start: ゲーム開始（リトライを含む）
-- retry: リトライボタン
-- game_over: 終了（survival_seconds、final_score、echo_count、gems_collected、end_reason）
-- game_name: pastself
-- GA4のレポートで独自パラメータを分析するには、管理 → カスタム定義に数値はカスタム指標、end_reason はイベントスコープのカスタムディメンションを登録する。
+- 独自のプレイイベントは送信しない。GA4 の標準ページアクセス解析のみ使用する。
