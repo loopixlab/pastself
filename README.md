@@ -16,6 +16,6 @@ Phaser は MIT ライセンス。ライセンスは LICENSE-Phaser.md に同梱�
 - game.js: 描画、移動、記録、再生、得点
 - phaser.min.js: Phaser 本体（ネット接続不要）
 
-## Google Analytics 4
-- analytics.js: GA4タグ（G-EMTFJBS855）と同意設定を管理。本番URLのみに送信し、許可された場合のみタグを読み込む。広告関連の同意は拒否状態。拒否してもゲームは利用可能。
-- 独自のプレイイベントは送信しない。GA4 の標準ページアクセス解析のみ使用する。
+## プライバシー・アクセス解析
+- privacy.html: SHADOW ASSASSIN と共通のプライバシーポリシー。
+- GA4は停止済み。Cloudflare Web Analytics のタグ発行後、Cookieレスアクセス解析を導入予定。
