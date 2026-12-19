@@ -2,3 +2,11 @@
 
 
 .privacy-link{display:block;text-align:center;max-width:max-content;margin:5px auto 0;padding:3px;color:#8a9cba;font-size:11px;text-decoration:underline}.privacy-link:focus-visible{outline:2px solid #52e1f4;outline-offset:2px}
+
+
+#energyGain{position:absolute;z-index:1;pointer-events:none;transform:translate(-50%,-50%);font:900 clamp(12px,3.6vw,20px) ui-monospace,monospace;color:#fff095;white-space:nowrap;text-shadow:0 2px 4px #000,0 0 8px #e9b72b;opacity:0}
+#game-area.hit #game{animation:impact-shake .28s ease-out}
+#game-area.hit::after{content:"";position:absolute;inset:0;z-index:3;background:#ff3c66;pointer-events:none;animation:impact-flash .36s ease-out forwards}
+@keyframes impact-shake{0%,100%{transform:translate(0)}20%{transform:translate(-6px,4px)}40%{transform:translate(5px,-4px)}60%{transform:translate(-3px,2px)}80%{transform:translate(2px,-1px)}}
+@keyframes impact-flash{0%{opacity:.38}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#game-area.hit #game,#game-area.hit::after{animation:none}#game-area.hit::after{opacity:0}}
