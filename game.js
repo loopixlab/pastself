@@ -73,7 +73,7 @@ class PastSelf extends Phaser.Scene{
  g.lineStyle(2,0x344769,.8);g.strokeRoundedRect(13,13,574,574,12);g.lineStyle(4,0x52e1f4,.55);
  for(const [x,y,dx,dy] of [[16,16,1,1],[584,16,-1,1],[16,584,1,-1],[584,584,-1,-1]]){g.lineBetween(x,y,x+24*dx,y);g.lineBetween(x,y,x,y+24*dy)}
  // Old routes are subdued; the latest replay and current recording remain readable.
- for(let i=0;i<this.echoes.length;i++){const e=this.echoes[i];route(g,e.path,0xb78bff,i===this.echoes.length-1?.35:.09);if(i===this.echoes.length-1){const end=Math.min(300,Math.floor((e.phase||0)*30));route(g,e.path,0xd3a4ff,.94,Math.max(0,end-90),end);}}
+ for(let i=0;i<this.echoes.length;i++){const e=this.echoes[i];route(g,e.path,0x41dafa,i===this.echoes.length-1?.31:.075);if(i===this.echoes.length-1){const end=Math.min(300,Math.floor((e.phase||0)*30));route(g,e.path,0x74dffa,.65,Math.max(0,end-90),end);}}
  route(g,this.record,0x41dafa,.72);
  for(let i=0;i<this.echoes.length;i++){const e=this.echoes[i];avatar(g,e.x,e.y,true);}
  // A warning ring marks where the next copy will materialize.
