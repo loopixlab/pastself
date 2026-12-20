@@ -10,3 +10,7 @@
 @keyframes impact-shake{0%,100%{transform:translate(0)}20%{transform:translate(-6px,4px)}40%{transform:translate(5px,-4px)}60%{transform:translate(-3px,2px)}80%{transform:translate(2px,-1px)}}
 @keyframes impact-flash{0%{opacity:.38}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){#game-area.hit #game,#game-area.hit::after{animation:none}#game-area.hit::after{opacity:0}}
+
+
+.hud{grid-template-columns:1.2fr 1fr .8fr;margin-bottom:6px}.hud small{letter-spacing:0;font-weight:700}.hud>div:first-child strong{color:#55def6;font-size:clamp(25px,6vw,38px)}.hud>div{justify-content:center}.echo-clock{display:flex;align-items:center;gap:10px;margin:7px 2px 9px;color:#a9b9d1;font-size:12px;font-weight:700}.echo-clock span{white-space:nowrap}.echo-clock b{color:#d8b4fe;font-variant-numeric:tabular-nums}.echo-track{flex:1;height:6px;background:#25243d;border-radius:20px;overflow:hidden}.echo-track>div{height:100%;background:#b78bff;border-radius:20px;width:0}.unit-tag{position:absolute;z-index:1;pointer-events:none;transform:translate(-50%,-50%);font-size:clamp(10px,2.8vw,14px);font-weight:800;white-space:nowrap;text-shadow:0 1px 3px #000,0 0 4px #000,0 0 4px #000;opacity:0}#meTag{color:#8beeff}#echoTag{color:#e2baff}.echo-spawn #game{animation:echo-pulse .35s ease-out}@keyframes echo-pulse{0%,100%{transform:translate(0)}25%{transform:translate(3px,-2px)}50%{transform:translate(-2px,2px)}}@media(prefers-reduced-motion:reduce){.echo-spawn #game{animation:none}}
+#bar{background:#facc15}
